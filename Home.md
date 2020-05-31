@@ -18,3 +18,8 @@ Three shifts which are the same of weekends and weekdays:
 
 # Rules for swaps
 1. Cannot have more than 3-way swap (to ease complexity on doctors to stick to it)
+1. When doing a long day/night on a weekend, can split over two weekends (to make swaps easier)
+
+# Some things to note:
+
+# Future feature
