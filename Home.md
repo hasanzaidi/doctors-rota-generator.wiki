@@ -14,3 +14,4 @@ Three shifts which are the same of weekends and weekdays:
  * 5 nights on weekdays
  * 1 long day weekend (i.e. a long day on both Saturday and Sunday on same weekend)
  * 1 night weekend (i.e. a night on both Saturday and Sunday on same weekend)
+1. After a night shift, a doctor must wait a minimum 13 hours before doing another shift.
