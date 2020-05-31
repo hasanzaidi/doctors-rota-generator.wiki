@@ -6,7 +6,7 @@ Three shifts which are the same of weekends and weekdays:
 * "Long day" - 08:30 - 21:00
 * "Night" - 20:30 - 09:00 (+1)
 
-# Rules
+# Rules for rota generation
 1. No doctor can work more than 47 hours
 1. No doctor can work more than 7 days in a row
 1. Over a 10 week/10 doctor period they cannot do more than:
@@ -15,3 +15,6 @@ Three shifts which are the same of weekends and weekdays:
  * 1 long day weekend (i.e. a long day on both Saturday and Sunday on same weekend)
  * 1 night weekend (i.e. a night on both Saturday and Sunday on same weekend)
 1. After a night shift, a doctor must wait a minimum 13 hours before doing another shift.
+
+# Rules for swaps
+1. Cannot have more than 3-way swap (to ease complexity on doctors to stick to it)
